@@ -9,5 +9,35 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261223-070738-3909-TwoTimePredictabilityNSITLeggettGarg",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "2672e41e5cfe6afc77646fdbed06f92a14b58c25b0c7ed6d8a295cf17e40b91a",
+      "source": {
+        "revision": "4e42556eb25f214546ca296728cf934876c094d8",
+        "path": "README.md",
+        "sha256": "e8decf44df234c6bbc4661e0d092a638e0fdf3f9fe4e33006a0b8bddd30b932b",
+        "authors": [
+          "S. Mal",
+          "M. Banik",
+          "S. K. Choudhary"
+        ],
+        "locator": "Pages 3–4, Section III.A, Equation 9 and the factorization statement preceding it",
+        "prior_credit": "The two-time implication is attributed by the fixed paper to Mal, Banik and Choudhary and to Nath, Saha, Home and Sinha. The paper recalls the result before its new three-time analysis. The present proof directly verifies the implication on normalized finite probability tables."
+      },
+      "reading": {
+        "en": {
+          "statement": "Suppose the three normalized binary pair distributions are perfectly predictable and their earlier and later marginals agree with the corresponding single-time distributions. Then each pair distribution factors into its two single-time marginals, and the Leggett–Garg expression C12 + C23 − C13 is at most one. Equivalently, under the same marginal consistency, a strict violation excludes perfect two-time predictability.",
+          "title": "Perfect two-time predictability with consistent marginals satisfies Leggett-Garg",
+          "value": "Each deterministic pair has exactly one certain outcome. The shared marginals force the corresponding signs to agree across pairs. The three correlations are then products of three fixed signs, which obey the claimed Leggett–Garg bound."
+        },
+        "zh": {
+          "statement": "若三个归一二元双时刻分布均完全可预测，且前后时刻边缘均与对应单时刻分布一致，则每个双时刻分布可分解为两个单时刻边缘之积，且 Leggett–Garg 表达式 C12 + C23 − C13 至多为一。等价地，在相同边缘一致条件下，严格违背排除完全双时刻可预测性。",
+          "title": "边缘一致的完全双时刻可预测性推出 Leggett–Garg 界",
+          "value": "将原文的有限概率表与一致性假设精确形式化，并独立核验证明。"
+        }
+      }
+    }
+  }
 }
