@@ -1,0 +1,77 @@
+{
+  "clauses": [
+    {
+      "excerpt": "NSIT2T ∧ Pred2 =⇒",
+      "id": "twoTimePredictabilityNSITLeggettGarg",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  ∀ (p12 p13 p23 : Bool × Bool → ℝ) (p1 p2 p3 : Bool → ℝ),\n    validOutcomeDistribution p12 → validOutcomeDistribution p13 → validOutcomeDistribution p23 →\n    perfectlyPredictable p12 → perfectlyPredictable p13 → perfectlyPredictable p23 →\n    (∀ a, pairRow p12 a = p1 a) → (∀ a, pairRow p13 a = p1 a) →\n    (∀ b, pairColumn p12 b = p2 b) → (∀ b, pairRow p23 b = p2 b) →\n    (∀ c, pairColumn p13 c = p3 c) → (∀ c, pairColumn p23 c = p3 c) →\n    (∀ a b, p12 (a,b) = p1 a * p2 b) ∧\n    (∀ a c, p13 (a,c) = p1 a * p3 c) ∧\n    (∀ b c, p23 (b,c) = p2 b * p3 c) ∧\n    pairCorrelation p12 + pairCorrelation p23 - pairCorrelation p13 ≤ 1",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-4e42556eb25f214546ca296728cf934876c094d8",
+  "reading": {
+    "en": {
+      "contribution": "Independent Lean proof of the exact finite probability statement.",
+      "credit": "The two-time implication is attributed by the fixed paper to Mal, Banik and Choudhary and to Nath, Saha, Home and Sinha. The paper recalls the result before its new three-time analysis. The present proof directly verifies the implication on normalized finite probability tables.",
+      "motivation": "Each deterministic pair has exactly one certain outcome. The shared marginals force the corresponding signs to agree across pairs. The three correlations are then products of three fixed signs, which obey the claimed Leggett–Garg bound.",
+      "statement": "Suppose the three normalized binary pair distributions are perfectly predictable and their earlier and later marginals agree with the corresponding single-time distributions. Then each pair distribution factors into its two single-time marginals, and the Leggett–Garg expression C12 + C23 − C13 is at most one. Equivalently, under the same marginal consistency, a strict violation excludes perfect two-time predictability.",
+      "title": "Perfect two-time predictability with consistent marginals satisfies Leggett-Garg"
+    },
+    "zh": {
+      "contribution": "独立提供精确 Lean 命题与证明。",
+      "credit": "保留原文及其引用的先前成果。",
+      "motivation": "核验原文的概率论结论。",
+      "statement": "若三个归一二元双时刻分布均完全可预测，且前后时刻边缘均与对应单时刻分布一致，则每个双时刻分布可分解为两个单时刻边缘之积，且 Leggett–Garg 表达式 C12 + C23 − C13 至多为一。等价地，在相同边缘一致条件下，严格违背排除完全双时刻可预测性。",
+      "title": "边缘一致的完全双时刻可预测性推出 Leggett–Garg 界"
+    }
+  },
+  "repository": "lean4human/L4H-20261223-070738-3909-TwoTimePredictabilityNSITLeggettGarg",
+  "review_scope": {
+    "boundary_cases": "The deterministic outcomes may independently be either of the two signs, and equality in the Leggett–Garg bound is included.",
+    "correspondence": {
+      "conclusion": "Suppose the three normalized binary pair distributions are perfectly predictable and their earlier and later marginals agree with the corresponding single-time distributions. Then each pair distribution factors into its two single-time marginals, and the Leggett–Garg expression C12 + C23 − C13 is at most one. Equivalently, under the same marginal consistency, a strict violation excludes perfect two-time predictability.",
+      "correspondence": "The joint arrays encode precisely the three two-time protocols at fixed settings. Each of the six marginal equalities is an earlier or later marginal consistency condition, as in induction and pairwise NSIT. The conjunction of the three factorizations and correlation inequality proves the implication and its contrapositive pointwise for any choice of settings.",
+      "definitions": "At fixed choices of settings, use three normalized nonnegative binary pair arrays. The earlier marginal constraints express induction and the later marginal constraints express the three pairwise NSIT conditions. Correlations are averages of products of the outcome signs, which are plus or minus one.",
+      "hypotheses": "At fixed choices of settings, use three normalized nonnegative binary pair arrays. The earlier marginal constraints express induction and the later marginal constraints express the three pairwise NSIT conditions. Correlations are averages of products of the outcome signs, which are plus or minus one.",
+      "reviewer": "site-review-sWjDehRQ2Wri8HH5K5BlRjo34qEmKfIdN4Q8iq7Iu8g",
+      "scope": "Pages 3–4, Section III.A, Equation 9 and the factorization statement preceding it",
+      "source_statement": "Suppose the three normalized binary pair distributions are perfectly predictable and their earlier and later marginals agree with the corresponding single-time distributions. Then each pair distribution factors into its two single-time marginals, and the Leggett–Garg expression C12 + C23 − C13 is at most one. Equivalently, under the same marginal consistency, a strict violation excludes perfect two-time predictability."
+    },
+    "dependencies": "Finite sums of real nonnegative probabilities, elementary algebra, and binary outcomes in Mathlib.",
+    "domains": "At fixed choices of settings, use three normalized nonnegative binary pair arrays. The earlier marginal constraints express induction and the later marginal constraints express the three pairwise NSIT conditions. Correlations are averages of products of the outcome signs, which are plus or minus one.",
+    "nonvacuity": "Three pair arrays concentrated on the same three fixed signs meet every hypothesis.",
+    "preparer": "site-publication-4e42556eb25f214546ca296728cf934876c094d8",
+    "reviewer": "site-review-sWjDehRQ2Wri8HH5K5BlRjo34qEmKfIdN4Q8iq7Iu8g",
+    "source_sha256": "e8decf44df234c6bbc4661e0d092a638e0fdf3f9fe4e33006a0b8bddd30b932b",
+    "target_digest": "2672e41e5cfe6afc77646fdbed06f92a14b58c25b0c7ed6d8a295cf17e40b91a"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "S. Mal",
+      "M. Banik",
+      "S. K. Choudhary"
+    ],
+    "locator": "Pages 3–4, Section III.A, Equation 9 and the factorization statement preceding it",
+    "path": "README.md",
+    "prior_credit": "The two-time implication is attributed by the fixed paper to Mal, Banik and Choudhary and to Nath, Saha, Home and Sinha. The paper recalls the result before its new three-time analysis. The present proof directly verifies the implication on normalized finite probability tables.",
+    "revision": "4e42556eb25f214546ca296728cf934876c094d8",
+    "sha256": "e8decf44df234c6bbc4661e0d092a638e0fdf3f9fe4e33006a0b8bddd30b932b"
+  },
+  "source_digest": "e8decf44df234c6bbc4661e0d092a638e0fdf3f9fe4e33006a0b8bddd30b932b",
+  "sources": {
+    "README.md": {
+      "sha256": "e8decf44df234c6bbc4661e0d092a638e0fdf3f9fe4e33006a0b8bddd30b932b"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Algebra.BigOperators.Group.Finset.Basic\nimport Mathlib.Basic.Real.Basic\nimport Mathlib.Algebra.Order.BigOperators.Group.Finset\nimport Mathlib.Data.Fintype.Basic\nimport Mathlib.Data.Fintype.Prod\n\nopen scoped BigOperators\n\ndef validOutcomeDistribution {Ω : Type} [Fintype Ω] (p : Ω → ℝ) : Prop :=\n  (∀ s, 0 ≤ p s) ∧ (∑ s, p s) = 1\n\ndef perfectlyPredictable {Ω : Type} (p : Ω → ℝ) : Prop :=\n  ∀ s, p s = 0 ∨ p s = 1\n\ndef pairRow (P : Bool × Bool → ℝ) (a : Bool) : ℝ := ∑ b : Bool, P (a,b)\ndef pairColumn (P : Bool × Bool → ℝ) (b : Bool) : ℝ := ∑ a : Bool, P (a,b)\ndef outcomeSign (b : Bool) : ℝ := if b then 1 else -1\ndef pairCorrelation (P : Bool × Bool → ℝ) : ℝ :=\n  ∑ ab : Bool × Bool, outcomeSign ab.1 * outcomeSign ab.2 * P ab\n\ndef wishpool_target_prop : Prop :=\n  ∀ (p12 p13 p23 : Bool × Bool → ℝ) (p1 p2 p3 : Bool → ℝ),\n    validOutcomeDistribution p12 → validOutcomeDistribution p13 → validOutcomeDistribution p23 →\n    perfectlyPredictable p12 → perfectlyPredictable p13 → perfectlyPredictable p23 →\n    (∀ a, pairRow p12 a = p1 a) → (∀ a, pairRow p13 a = p1 a) →\n    (∀ b, pairColumn p12 b = p2 b) → (∀ b, pairRow p23 b = p2 b) →\n    (∀ c, pairColumn p13 c = p3 c) → (∀ c, pairColumn p23 c = p3 c) →\n    (∀ a b, p12 (a,b) = p1 a * p2 b) ∧\n    (∀ a c, p13 (a,c) = p1 a * p3 c) ∧\n    (∀ b c, p23 (b,c) = p2 b * p3 c) ∧\n    pairCorrelation p12 + pairCorrelation p23 - pairCorrelation p13 ≤ 1\n",
+    "state": "preparing",
+    "target_digest": "2672e41e5cfe6afc77646fdbed06f92a14b58c25b0c7ed6d8a295cf17e40b91a"
+  },
+  "target_id": "proposition"
+}
