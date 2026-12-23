@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "2672e41e5cfe6afc77646fdbed06f92a14b58c25b0c7ed6d8a295cf17e40b91a",
-      "source": {
-        "revision": "4e42556eb25f214546ca296728cf934876c094d8",
-        "path": "README.md",
-        "sha256": "e8decf44df234c6bbc4661e0d092a638e0fdf3f9fe4e33006a0b8bddd30b932b",
-        "authors": [
-          "S. Mal",
-          "M. Banik",
-          "S. K. Choudhary"
-        ],
-        "locator": "Pages 3–4, Section III.A, Equation 9 and the factorization statement preceding it",
-        "prior_credit": "The two-time implication is attributed by the fixed paper to Mal, Banik and Choudhary and to Nath, Saha, Home and Sinha. The paper recalls the result before its new three-time analysis. The present proof directly verifies the implication on normalized finite probability tables."
-      },
       "reading": {
         "en": {
           "statement": "Suppose the three normalized binary pair distributions are perfectly predictable and their earlier and later marginals agree with the corresponding single-time distributions. Then each pair distribution factors into its two single-time marginals, and the Leggett–Garg expression C12 + C23 − C13 is at most one. Equivalently, under the same marginal consistency, a strict violation excludes perfect two-time predictability.",
@@ -37,7 +23,45 @@
           "title": "边缘一致的完全双时刻可预测性推出 Leggett–Garg 界",
           "value": "将原文的有限概率表与一致性假设精确形式化，并独立核验证明。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The deterministic outcomes may independently be either of the two signs, and equality in the Leggett–Garg bound is included.",
+        "correspondence": {
+          "conclusion": "Suppose the three normalized binary pair distributions are perfectly predictable and their earlier and later marginals agree with the corresponding single-time distributions. Then each pair distribution factors into its two single-time marginals, and the Leggett–Garg expression C12 + C23 − C13 is at most one. Equivalently, under the same marginal consistency, a strict violation excludes perfect two-time predictability.",
+          "correspondence": "The joint arrays encode precisely the three two-time protocols at fixed settings. Each of the six marginal equalities is an earlier or later marginal consistency condition, as in induction and pairwise NSIT. The conjunction of the three factorizations and correlation inequality proves the implication and its contrapositive pointwise for any choice of settings.",
+          "definitions": "At fixed choices of settings, use three normalized nonnegative binary pair arrays. The earlier marginal constraints express induction and the later marginal constraints express the three pairwise NSIT conditions. Correlations are averages of products of the outcome signs, which are plus or minus one.",
+          "hypotheses": "At fixed choices of settings, use three normalized nonnegative binary pair arrays. The earlier marginal constraints express induction and the later marginal constraints express the three pairwise NSIT conditions. Correlations are averages of products of the outcome signs, which are plus or minus one.",
+          "reviewer": "site-review-sWjDehRQ2Wri8HH5K5BlRjo34qEmKfIdN4Q8iq7Iu8g",
+          "scope": "Pages 3–4, Section III.A, Equation 9 and the factorization statement preceding it",
+          "source_statement": "Suppose the three normalized binary pair distributions are perfectly predictable and their earlier and later marginals agree with the corresponding single-time distributions. Then each pair distribution factors into its two single-time marginals, and the Leggett–Garg expression C12 + C23 − C13 is at most one. Equivalently, under the same marginal consistency, a strict violation excludes perfect two-time predictability."
+        },
+        "dependencies": "Finite sums of real nonnegative probabilities, elementary algebra, and binary outcomes in Mathlib.",
+        "domains": "At fixed choices of settings, use three normalized nonnegative binary pair arrays. The earlier marginal constraints express induction and the later marginal constraints express the three pairwise NSIT conditions. Correlations are averages of products of the outcome signs, which are plus or minus one.",
+        "evidence": {
+          "audit_sha256": "90443c4a5b809f744d5db00d2b16838789c4b759d2cdd07534242da06af5997a",
+          "owner_pull_request": 1,
+          "proposal_sha256": "f218047f9615f9685142f3f7e330b593ed5a46e384e5762dcaac5d1c936529ab"
+        },
+        "nonvacuity": "Three pair arrays concentrated on the same three fixed signs meet every hypothesis.",
+        "preparer": "site-publication-4e42556eb25f214546ca296728cf934876c094d8",
+        "reviewer": "site-review-sWjDehRQ2Wri8HH5K5BlRjo34qEmKfIdN4Q8iq7Iu8g",
+        "source_sha256": "e8decf44df234c6bbc4661e0d092a638e0fdf3f9fe4e33006a0b8bddd30b932b",
+        "target_digest": "2672e41e5cfe6afc77646fdbed06f92a14b58c25b0c7ed6d8a295cf17e40b91a"
+      },
+      "source": {
+        "authors": [
+          "S. Mal",
+          "M. Banik",
+          "S. K. Choudhary"
+        ],
+        "locator": "Pages 3–4, Section III.A, Equation 9 and the factorization statement preceding it",
+        "path": "README.md",
+        "prior_credit": "The two-time implication is attributed by the fixed paper to Mal, Banik and Choudhary and to Nath, Saha, Home and Sinha. The paper recalls the result before its new three-time analysis. The present proof directly verifies the implication on normalized finite probability tables.",
+        "revision": "4e42556eb25f214546ca296728cf934876c094d8",
+        "sha256": "e8decf44df234c6bbc4661e0d092a638e0fdf3f9fe4e33006a0b8bddd30b932b"
+      },
+      "state": "ready",
+      "target_digest": "2672e41e5cfe6afc77646fdbed06f92a14b58c25b0c7ed6d8a295cf17e40b91a"
     }
   }
 }

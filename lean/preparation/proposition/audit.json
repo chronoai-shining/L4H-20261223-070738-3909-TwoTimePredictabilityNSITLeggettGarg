@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "When all three signs agree the combination equals one, so the bound is attained. With signs plus, minus, plus it equals minus three. Predictability is only required of the three tables used, a weaker hypothesis than Pred2 for all settings.",
+      "clause": "twoTimePredictabilityNSITLeggettGarg",
+      "conclusion": "Each pair table equals the product of its two single-time laws, and the correlation of times one and two plus that of times two and three minus that of times one and three is at most one, the inequality of Equation 2.",
+      "definitions": "Rows and columns are sums over the later or earlier binary outcome. The sign map sends true to plus one and false to minus one, and each correlation is the sign-weighted sum of a table, as in the definition after Equation 2.",
+      "dependencies": "Only Mathlib finite sums over the binary type and its square, real arithmetic and order are used. The file elaborates with Lean 4.35.0 and the pinned Mathlib without messages.",
+      "hypotheses": "Validity and perfect predictability of the three tables, three row equalities expressing induction for the first and second outcomes, and three column equalities expressing the NSIT conditions for the time pairs one and two, one and three, and two and three.",
+      "nonvacuity": "Point masses at any three fixed signs, with single-time laws concentrated at those signs, satisfy all twelve hypotheses, so the conclusion applies to a nonempty set of inputs.",
+      "quantifiers": "Universal over three real pair tables on two binary outcomes and three single-time laws, which is the paper's statement at one fixed triple of settings. The paper's quantification over settings is recovered by applying the clause to each triple.",
+      "scope_and_credit": "The clause covers the recalled factorization and Equation 9 but not their converse. It is credited to Mal, Banik and Choudhary, with Nath, Saha, Home and Sinha in the prior credit, consistent with the form other.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "f218047f9615f9685142f3f7e330b593ed5a46e384e5762dcaac5d1c936529ab",
+  "repository": "lean4human/L4H-20261223-070738-3909-TwoTimePredictabilityNSITLeggettGarg",
+  "reviewer_operation": "site-review-sWjDehRQ2Wri8HH5K5BlRjo34qEmKfIdN4Q8iq7Iu8g",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The passage recalls two claims: under induction, the three pairwise NSIT conditions and Pred2 force factorization of the pair table, and Equation 9, that under the NSIT conditions a Leggett–Garg violation excludes Pred2. The clause concludes factorization of all three pair tables and the inequality under the same hypotheses, which is the contrapositive of Equation 9, so both claims are covered.",
+  "source_digest": "e8decf44df234c6bbc4661e0d092a638e0fdf3f9fe4e33006a0b8bddd30b932b",
+  "target_id": "proposition"
+}
